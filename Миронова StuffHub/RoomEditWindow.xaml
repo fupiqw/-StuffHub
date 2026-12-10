@@ -1,0 +1,60 @@
+﻿<Window x:Class="Миронова_StuffHub.RoomEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Миронова_StuffHub"
+        mc:Ignorable="d"
+        Title="Данные номера" Height="500" Width="350"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize"
+        Background="#FFCFE7FF">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Номер (например, 101):" Grid.Row="0" Margin="0,0,0,5"/>
+        <TextBox x:Name="txtRoomNumber" Grid.Row="1" Height="25" Margin="0,0,0,10"/>
+
+        <TextBlock Text="Класс:" Grid.Row="2" Margin="0,0,0,5"/>
+        <ComboBox x:Name="cmbClass" Grid.Row="3" Height="25" Margin="0,0,0,10"/>
+
+        <TextBlock Text="Этаж:" Grid.Row="4" Margin="0,0,0,5"/>
+        <ComboBox x:Name="cmbFloor" Grid.Row="5" Height="25" Margin="0,0,0,10"/>
+
+        <TextBlock Text="Кол-во комнат:" Grid.Row="6" Margin="0,0,0,5"/>
+        <TextBox x:Name="txtRoomsCount" Grid.Row="7" Height="25" Margin="0,0,0,10"/>
+
+        <TextBlock Text="Вместимость (чел.):" Grid.Row="8" Margin="0,0,0,5"/>
+        <TextBox x:Name="txtCapacity" Grid.Row="9" Height="25" Margin="0,0,0,10"/>
+
+        <TextBlock Text="Цена за сутки:" Grid.Row="10" Margin="0,0,0,5"/>
+        <TextBox x:Name="txtPrice" Grid.Row="11" Height="25" Margin="0,0,0,10"/>
+
+        <TextBlock Text="Статус:" Grid.Row="12" Margin="0,0,0,5"/>
+        <ComboBox x:Name="cmbStatus" Grid.Row="13" Height="25" Margin="0,0,0,15">
+            <ComboBoxItem Content="Свободен" Tag="0"/>
+            <ComboBoxItem Content="Занят" Tag="1"/>
+            <ComboBoxItem Content="На ремонте" Tag="2"/>
+        </ComboBox>
+
+        <StackPanel Grid.Row="14" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="Сохранить" Width="100" Height="35" Background="#FF2ECCB3" Foreground="White" FontWeight="Bold" Click="BtnSave_Click" Margin="0,0,10,0"/>
+            <Button Content="Отмена" Width="100" Height="35" Background="#FF75251D" Foreground="White" FontWeight="Bold" Click="BtnCancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

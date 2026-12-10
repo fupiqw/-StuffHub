@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="cb41973f87434c08a1f7d85d5a90076c" Name="Diagram1">
+        <EntityTypeShape EntityType="user51_dbModel.Bookings" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="user51_dbModel.Clients" Width="1.5" PointX="0.75" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="user51_dbModel.Rooms" Width="1.5" PointX="0.75" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="user51_dbModel.Staff" Width="1.5" PointX="2.75" PointY="4.75" IsExpanded="true" />
+        <AssociationConnector Association="user51_dbModel.FK_Bookings_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="user51_dbModel.FK_Bookings_Rooms" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="user51_dbModel.Floors" Width="1.5" PointX="0.75" PointY="9.75" />
+        <EntityTypeShape EntityType="user51_dbModel.RoomClasses" Width="1.5" PointX="0.75" PointY="12.125" />
+        <AssociationConnector Association="user51_dbModel.FK_Rooms_Floors" />
+        <AssociationConnector Association="user51_dbModel.FK_Rooms_RoomClasses" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

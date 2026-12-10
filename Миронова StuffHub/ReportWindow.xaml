@@ -1,0 +1,39 @@
+﻿<Window x:Class="Миронова_StuffHub.ReportWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Миронова_StuffHub"
+        mc:Ignorable="d"
+        Title="StuffHub - Отчёт о загруженности" Height="450" Width="600"
+        WindowStartupLocation="CenterScreen">
+    <Grid Background="#FFCFE7FF">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#FF2C3350" Padding="15">
+            <TextBlock Text="Отчёт о загруженности гостиницы" Foreground="White" FontSize="22" FontWeight="Bold"/>
+        </Border>
+
+        <Border Grid.Row="1" Background="White" Padding="15" Margin="10">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <TextBlock Text="С:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <DatePicker x:Name="dpStart" Width="150" Height="25" Margin="0,0,15,0"/>
+
+                <TextBlock Text="По:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <DatePicker x:Name="dpEnd" Width="150" Height="25" Margin="0,0,20,0"/>
+
+                <Button Content="Сформировать" Width="150" Height="30" 
+                        Background="#FF1E7EBF" Foreground="White" FontWeight="Bold" 
+                        Click="BtnGenerate_Click"/>
+            </StackPanel>
+        </Border>
+
+        <StackPanel Grid.Row="2" Margin="20" VerticalAlignment="Top">
+            <TextBlock x:Name="txtResult" FontSize="16" TextWrapping="Wrap" LineHeight="30"/>
+        </StackPanel>
+    </Grid>
+</Window>
